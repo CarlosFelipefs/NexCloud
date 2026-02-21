@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36930.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexCloud", "NexCloud\NexCloud.csproj", "{DF5A0B58-4385-4F9F-B8C4-49C655E4EB03}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dominio", "Dominio\Dominio.csproj", "{BD419156-6639-4D38-895E-4355CF612AF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfraEstrutura", "InfraEstrutura\InfraEstrutura.csproj", "{1AC2BD2C-F1AF-4CCD-92AD-06231D3CB403}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{DF5A0B58-4385-4F9F-B8C4-49C655E4EB03}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DF5A0B58-4385-4F9F-B8C4-49C655E4EB03}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DF5A0B58-4385-4F9F-B8C4-49C655E4EB03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD419156-6639-4D38-895E-4355CF612AF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD419156-6639-4D38-895E-4355CF612AF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD419156-6639-4D38-895E-4355CF612AF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD419156-6639-4D38-895E-4355CF612AF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AC2BD2C-F1AF-4CCD-92AD-06231D3CB403}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AC2BD2C-F1AF-4CCD-92AD-06231D3CB403}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AC2BD2C-F1AF-4CCD-92AD-06231D3CB403}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AC2BD2C-F1AF-4CCD-92AD-06231D3CB403}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
