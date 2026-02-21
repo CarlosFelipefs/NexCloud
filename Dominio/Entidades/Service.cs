@@ -18,6 +18,8 @@ namespace NexCloud.Dominio.Entidades
         /// Plano escolhido.
         /// </summary>
         public Guid PlanId { get; private set; }
+        public Guid? GameServerId { get; private set; }
+        public Guid? HostingAccountId { get; private set; }
 
         /// <summary>
         /// Status do serviço (Active, Suspended...).
