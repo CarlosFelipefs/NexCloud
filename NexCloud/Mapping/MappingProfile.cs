@@ -1,4 +1,8 @@
 ﻿using AutoMapper;
+using NexCloud.Dominio.Dto;
+using NexCloud.Dominio.Entidades;
+using NexCloud.Dominio.Payments;
+using NexCloud.Dominio.Support;
 using System.Net.Sockets;
 using System.Numerics;
 
